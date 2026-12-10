@@ -19,7 +19,6 @@ To write a program for error detection using the Cyclic Redundancy Check (CRC-16
 
 ## 💻 PROGRAM
 
-```c
 #include<stdio.h>
 #include<string.h>
 #define Nstrlen(g)
@@ -75,8 +74,6 @@ void main() {
 
 
 }
-```c
-
 
 ## 💻 OUTPUT
 
